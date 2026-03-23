@@ -1,0 +1,261 @@
+business_id,name,industry,country,registration_number,city,is_canonical,record_id
+62d7850f-df15-4a4c-ac14-cf6ed65bddc9,Collins-Power,RETAIL,BR,REG-796559,Edwardsberg,True,62d7850f-df15-4a4c-ac14-cf6ed65bddc9
+c594bc2d-155e-43c8-b74d-6d3c95541511,Duffy-Dodd,CONSTRUCTION,US,REG-872737,Hughport,True,c594bc2d-155e-43c8-b74d-6d3c95541511
+50284e90-b635-4c7a-9fa5-aa32e51cfb09,Edwards Ltd,LOGISTICS,AR,REG-184759,South Jaketown,True,50284e90-b635-4c7a-9fa5-aa32e51cfb09
+d1a171c0-01de-4b2c-b944-1426149a97e9,O'Neill-Harding,FINANCE,GB,REG-785024,Carrollport,True,d1a171c0-01de-4b2c-b944-1426149a97e9
+f89a7ec4-6484-423f-bced-ba34289529ab,Smith and Sons,HOSPITALITY,BR,REG-215302,Port Angela,True,f89a7ec4-6484-423f-bced-ba34289529ab
+e11ad460-ef12-4f38-b348-15a8fd08ce15,"Lawrence, Doherty and Harding",HOSPITALITY,AR,REG-433717,Cameronstad,True,e11ad460-ef12-4f38-b348-15a8fd08ce15
+f8229691-f481-4a8f-8e5e-8c0cfb4cb93b,Taylor Group,FINANCE,DE,REG-679477,Carlshire,True,f8229691-f481-4a8f-8e5e-8c0cfb4cb93b
+7a8d35c9-5fc4-4925-b9f0-715030e77ea5,Fox Group,HOSPITALITY,BR,REG-499072,Deanside,True,7a8d35c9-5fc4-4925-b9f0-715030e77ea5
+21775185-bd5e-47d5-9034-7250d8bdbefe,Field Ltd,RETAIL,BR,REG-599125,East Ellietown,True,21775185-bd5e-47d5-9034-7250d8bdbefe
+da060984-1f1c-49ed-ba9f-df37fb243431,"Roberts, Brown and Evans",AGRICULTURE,US,REG-844867,West Scott,True,da060984-1f1c-49ed-ba9f-df37fb243431
+79e55def-c2db-4aba-868c-24adc6141fdf,Jackson-Jones,MANUFACTURING,BR,REG-782278,Gillmouth,True,79e55def-c2db-4aba-868c-24adc6141fdf
+5b263f9f-6031-477d-b31b-92eabed94e4e,"Gilbert, Wood and Cox",RETAIL,DE,REG-973627,Lake Iainborough,True,5b263f9f-6031-477d-b31b-92eabed94e4e
+0bfe65cb-5313-4779-89f2-d7c792f0c8e3,Chamberlain Inc,HEALTHCARE,BR,REG-800544,Bartonport,True,0bfe65cb-5313-4779-89f2-d7c792f0c8e3
+e51e59d4-fbbc-4be3-b7c4-3d2bf046e06b,Butler-Price,TECHNOLOGY,BR,REG-520048,New Mohammadbury,True,e51e59d4-fbbc-4be3-b7c4-3d2bf046e06b
+c7a5466a-e023-4587-9399-2d89a45d8a40,Fox-Cooper,HOSPITALITY,US,REG-238860,West Gail,True,c7a5466a-e023-4587-9399-2d89a45d8a40
+1ac0a06d-1522-4dd3-90ed-677cc60383ac,Pritchard LLC,ENERGY,AR,REG-770285,Tomview,True,1ac0a06d-1522-4dd3-90ed-677cc60383ac
+b7d522c1-60d9-46af-a2b2-57c4b35888d6,Williams and Sons,CONSTRUCTION,BR,REG-393242,New Brucehaven,True,b7d522c1-60d9-46af-a2b2-57c4b35888d6
+d3f404c8-14fd-4bc1-8d32-62231c1cdb01,"Shaw, Jones and Kennedy",RETAIL,BR,REG-522599,Adamsborough,True,d3f404c8-14fd-4bc1-8d32-62231c1cdb01
+d0c51f18-e9f7-40f6-8b13-2ac2c9969272,Walker Inc,CONSTRUCTION,BR,REG-216929,Port Kevin,True,d0c51f18-e9f7-40f6-8b13-2ac2c9969272
+243201d9-9825-4ac3-af9a-9d942651dbba,Barnes-Whitehouse,TECHNOLOGY,US,REG-304218,Lake Ronaldmouth,True,243201d9-9825-4ac3-af9a-9d942651dbba
+8a8ea9a7-caa3-4d47-be57-3d906008f060,Cook-Robson,ENERGY,DE,REG-493436,West Malcolm,True,8a8ea9a7-caa3-4d47-be57-3d906008f060
+80a2522e-9bfe-41ea-8dd5-78964ed6a9d1,Moore LLC,HEALTHCARE,BR,REG-730237,West Mohamedfort,True,80a2522e-9bfe-41ea-8dd5-78964ed6a9d1
+807c3ba9-e319-4a2a-a811-c6a6481c59fe,Francis-Parsons,FINANCE,DE,REG-849032,Port Chloe,True,807c3ba9-e319-4a2a-a811-c6a6481c59fe
+6d125044-9312-46ad-b20e-5abfced39735,"Jones, Kaur and Blake",AGRICULTURE,BR,REG-448730,South Darrenshire,True,6d125044-9312-46ad-b20e-5abfced39735
+2db49143-851d-4fe1-86a3-10cb6dc83057,"Clark, Cooper and Hill",LOGISTICS,BR,REG-714245,Stephenside,True,2db49143-851d-4fe1-86a3-10cb6dc83057
+88d44198-2bca-41ec-a2cc-6e48549fadb1,Quinn Inc,AGRICULTURE,BR,REG-279917,New David,True,88d44198-2bca-41ec-a2cc-6e48549fadb1
+2c88cf43-fc73-42e0-893f-e30abf215dfd,"Kaur, Stewart and Fisher",FINANCE,US,REG-808231,Hydeburgh,True,2c88cf43-fc73-42e0-893f-e30abf215dfd
+3b681333-5c33-4dd2-b601-c82cd079d97a,"Barnett, Parsons and Briggs",CONSTRUCTION,GB,REG-734648,Richardsonville,True,3b681333-5c33-4dd2-b601-c82cd079d97a
+7db89576-e2e7-463c-82ad-624aea5bf737,Andrews Group,HOSPITALITY,US,REG-513023,Meganbury,True,7db89576-e2e7-463c-82ad-624aea5bf737
+03c0a1c3-9df2-4a1d-b9df-f199933384c3,Mahmood-Parsons,RETAIL,BR,REG-225817,Bartontown,True,03c0a1c3-9df2-4a1d-b9df-f199933384c3
+ba23143c-258b-41a7-b43b-11aa9754f58d,Williams-Long,CONSTRUCTION,BR,REG-701561,Port Guyberg,True,ba23143c-258b-41a7-b43b-11aa9754f58d
+7639f946-deff-4097-bfbb-10bf98e59fa4,Lloyd-Burke,AGRICULTURE,GB,REG-608711,North Natalieshire,True,7639f946-deff-4097-bfbb-10bf98e59fa4
+38baff80-fea8-4cf8-a459-b234500ae1a7,Mistry Inc,HOSPITALITY,US,REG-671245,Reidton,True,38baff80-fea8-4cf8-a459-b234500ae1a7
+25cee49c-c72e-40a7-9cd2-df1a3f6f148c,Wright-Barber,RETAIL,BR,REG-603285,Rachelport,True,25cee49c-c72e-40a7-9cd2-df1a3f6f148c
+417b6293-fb66-444e-94f9-faf434a99a42,Curtis Group,HEALTHCARE,BR,REG-127736,West Sylvia,True,417b6293-fb66-444e-94f9-faf434a99a42
+bb3ec0d5-cf1d-47cf-8177-1441382baa87,Edwards Ltd,ENERGY,BR,REG-293125,Carolynberg,True,bb3ec0d5-cf1d-47cf-8177-1441382baa87
+45f28819-7ac3-4415-99a3-37a05d76e3a6,Daniels-Andrews,ENERGY,BR,REG-868061,Allenhaven,True,45f28819-7ac3-4415-99a3-37a05d76e3a6
+d3b7addf-471a-456f-89c3-464fe59dac2e,Brown-Boyle,AGRICULTURE,BR,REG-152472,Port Jeanshire,True,d3b7addf-471a-456f-89c3-464fe59dac2e
+5c5557b2-e18a-4e0d-a4ba-0e1197315c58,Marshall Ltd,ENERGY,US,REG-364234,North Alisontown,True,5c5557b2-e18a-4e0d-a4ba-0e1197315c58
+b73ef1d9-aadc-49e6-81e3-31688889a545,Morgan-Smith,MANUFACTURING,GB,REG-601328,Port Antonymouth,True,b73ef1d9-aadc-49e6-81e3-31688889a545
+4230c47f-93dc-49d3-8417-73a1d811b184,"Schofield, Grant and Spencer",ENERGY,BR,REG-697881,Port Peter,True,4230c47f-93dc-49d3-8417-73a1d811b184
+5ef86735-0109-4bc4-b8dc-36b454edbd2f,"Gill, Collier and Davis",CONSTRUCTION,BR,REG-832617,Welchview,True,5ef86735-0109-4bc4-b8dc-36b454edbd2f
+02b8a9df-ed15-4627-943a-453b75d23684,"Bird, Banks and Finch",TECHNOLOGY,BR,REG-120440,Alihaven,True,02b8a9df-ed15-4627-943a-453b75d23684
+47e77e90-a963-4e4c-b6af-9989d9e39d35,"Smith, Wilson and Cooper",FINANCE,BR,REG-750122,Lake Kayleighview,True,47e77e90-a963-4e4c-b6af-9989d9e39d35
+780b6049-7169-4664-8e04-6e93d589d789,Foster-King,FINANCE,US,REG-245144,Port Henryburgh,True,780b6049-7169-4664-8e04-6e93d589d789
+32ae4817-993e-4961-8965-162b6b1ec8eb,Robinson-Warner,ENERGY,US,REG-237080,East Eileen,True,32ae4817-993e-4961-8965-162b6b1ec8eb
+9a14aae0-3cba-42e4-a03f-435af3089728,"Jones, Cooke and White",CONSTRUCTION,BR,REG-501540,Brownview,True,9a14aae0-3cba-42e4-a03f-435af3089728
+6b031e5d-4236-4695-bc34-164a92738d59,Wright-Lees,LOGISTICS,US,REG-371360,Port Malcolm,True,6b031e5d-4236-4695-bc34-164a92738d59
+918606cb-103c-4931-9e65-435ff12118b6,"Hill, Pratt and Matthews",HEALTHCARE,BR,REG-425630,West Connorport,True,918606cb-103c-4931-9e65-435ff12118b6
+b3edbd24-e6f1-44a3-97b2-d6c2bef12eec,"Graham, Davies and James",TECHNOLOGY,AR,REG-206205,Robertsland,True,b3edbd24-e6f1-44a3-97b2-d6c2bef12eec
+4d658c12-80cb-462e-b838-8a9aedf02a78,"Edwards, Smith and Richardson",TECHNOLOGY,US,REG-917721,New Hazelburgh,True,4d658c12-80cb-462e-b838-8a9aedf02a78
+b9125dda-6674-433f-94b3-94e6726d06ba,"Armstrong, Smart and Dixon",CONSTRUCTION,AR,REG-339282,Kellyville,True,b9125dda-6674-433f-94b3-94e6726d06ba
+ea2419d4-e4f9-45e7-b669-8661475a8509,Evans PLC,LOGISTICS,GB,REG-800875,Duncanfurt,True,ea2419d4-e4f9-45e7-b669-8661475a8509
+5c575ccd-3c40-459b-a639-b8760bd70b17,"Buckley, Hunter and Ahmed",FINANCE,BR,REG-504424,West Brendaport,True,5c575ccd-3c40-459b-a639-b8760bd70b17
+50865e77-b105-46af-b3a0-788d4e421546,"Carter, Moore and Davies",RETAIL,AR,REG-186751,South Melissa,True,50865e77-b105-46af-b3a0-788d4e421546
+fda8a4c0-38e3-4891-a72f-b0710bba6751,Robinson Inc,MANUFACTURING,BR,REG-510198,Blakeport,True,fda8a4c0-38e3-4891-a72f-b0710bba6751
+d452507f-96a9-480e-8286-0257829d0319,Jennings-Gibson,FINANCE,US,REG-375360,South Mary,True,d452507f-96a9-480e-8286-0257829d0319
+30e98bce-4a87-41ff-a0e3-801d00902657,Barrett-White,HOSPITALITY,DE,REG-259095,East Lauraland,True,30e98bce-4a87-41ff-a0e3-801d00902657
+5156bcd3-eb78-471e-9ba4-fa29b0c3c681,Clarke Inc,RETAIL,GB,REG-782666,South Karl,True,5156bcd3-eb78-471e-9ba4-fa29b0c3c681
+caf78f6e-6de7-4d62-8531-5ffc2447ccb0,Pearce-Rowe,HEALTHCARE,US,REG-488883,West Marymouth,True,caf78f6e-6de7-4d62-8531-5ffc2447ccb0
+8924dc0c-e217-431f-9f5f-6fd819419003,"Cox, Rowley and Harvey",MANUFACTURING,US,REG-625687,Marshallchester,True,8924dc0c-e217-431f-9f5f-6fd819419003
+79aac176-ec5b-4b0f-9fe2-45abd268361e,Robinson-Bibi,HEALTHCARE,BR,REG-175999,Port Hollytown,True,79aac176-ec5b-4b0f-9fe2-45abd268361e
+55b8738c-3478-4bfb-ab0a-82dad7f6fe3b,"Hall, Sims and Richardson",FINANCE,BR,REG-137452,Port Alison,True,55b8738c-3478-4bfb-ab0a-82dad7f6fe3b
+2299bf60-394f-4322-af32-3915efbd2e35,King LLC,MANUFACTURING,BR,REG-396874,Port Jayne,True,2299bf60-394f-4322-af32-3915efbd2e35
+83bcc8dd-a913-425e-ace2-6a9e2f431e7e,Bell Ltd,HEALTHCARE,US,REG-193062,Thompsonview,True,83bcc8dd-a913-425e-ace2-6a9e2f431e7e
+86911e62-4cfd-4113-8725-9798398c3b93,Norman Inc,FINANCE,AR,REG-253533,South Robert,True,86911e62-4cfd-4113-8725-9798398c3b93
+b5993f4e-58f9-4431-8291-ecbf30f2d3db,Garner-Smith,ENERGY,BR,REG-622954,Kellyborough,True,b5993f4e-58f9-4431-8291-ecbf30f2d3db
+ecb9112c-b32c-4852-b58d-e829f9c3593a,"Oliver, Hart and Clark",HEALTHCARE,BR,REG-631823,Geraldinehaven,True,ecb9112c-b32c-4852-b58d-e829f9c3593a
+5b545606-cab7-4646-a548-405993ccab90,"Long, Long and Lyons",MANUFACTURING,BR,REG-962702,Gillianburgh,True,5b545606-cab7-4646-a548-405993ccab90
+21b16cf4-b83c-4040-9dfc-4929b0daa92a,Barker-Lane,CONSTRUCTION,BR,REG-804460,Martinfort,True,21b16cf4-b83c-4040-9dfc-4929b0daa92a
+58e0f9cd-6c4d-4c53-8697-7a8a8a58a8f4,Watts-Holden,LOGISTICS,BR,REG-537992,Frankfurt,True,58e0f9cd-6c4d-4c53-8697-7a8a8a58a8f4
+5ef60335-69a2-4dd9-85b1-4d5527d3d402,Smith Group,CONSTRUCTION,US,REG-944042,Declanside,True,5ef60335-69a2-4dd9-85b1-4d5527d3d402
+38e487fd-891c-4e51-98dc-a19bc1256db5,Wright-Brown,HOSPITALITY,BR,REG-526139,Lake Donald,True,38e487fd-891c-4e51-98dc-a19bc1256db5
+571f9e7e-68c1-4f53-b814-814d98367972,Grant PLC,ENERGY,US,REG-398411,East Shaun,True,571f9e7e-68c1-4f53-b814-814d98367972
+96e9849d-f4bd-43f9-9beb-ac48fabf6908,Bibi and Sons,AGRICULTURE,BR,REG-495019,East Ericport,True,96e9849d-f4bd-43f9-9beb-ac48fabf6908
+a40d955d-f70e-45a8-a6ea-4272bfbacd97,Lee-Harris,TECHNOLOGY,DE,REG-843661,Gilberttown,True,a40d955d-f70e-45a8-a6ea-4272bfbacd97
+0c35f160-9e28-45c9-b741-34655793e983,Ellis Group,HOSPITALITY,US,REG-226224,New Chloe,True,0c35f160-9e28-45c9-b741-34655793e983
+972c63a7-fec9-4b3e-b33e-8e6398b9cb10,Nicholls Ltd,TECHNOLOGY,US,REG-197718,Port Colin,True,972c63a7-fec9-4b3e-b33e-8e6398b9cb10
+a67d07fd-7044-42c5-9ba7-47fac235e2b2,"Robinson, West and Evans",MANUFACTURING,US,REG-353110,New Jenniferville,True,a67d07fd-7044-42c5-9ba7-47fac235e2b2
+de213c99-7b92-4803-8fdd-b8c7e4f7ccb9,Smith PLC,FINANCE,GB,REG-754294,Lake Billy,True,de213c99-7b92-4803-8fdd-b8c7e4f7ccb9
+51de7368-a35d-4176-a871-f6032bd72cfd,Williams-Turner,TECHNOLOGY,AR,REG-196966,Janiceshire,True,51de7368-a35d-4176-a871-f6032bd72cfd
+9c4df2bb-f17e-41fe-af2c-d8d988ae52e1,Anderson Ltd,ENERGY,BR,REG-307192,Butlerside,True,9c4df2bb-f17e-41fe-af2c-d8d988ae52e1
+418d471d-ed7b-4924-9c10-672ba12ce4a6,Riley Ltd,MANUFACTURING,BR,REG-599366,West Dennis,True,418d471d-ed7b-4924-9c10-672ba12ce4a6
+a983f1e1-c3c3-41a0-921e-d387355c9db4,Sims-Parkin,TECHNOLOGY,DE,REG-846809,Lake Bryanside,True,a983f1e1-c3c3-41a0-921e-d387355c9db4
+da219695-38d3-45cc-8c74-5f654ae6d46a,"Roberts, Smith and Barton",ENERGY,AR,REG-385424,West Hughtown,True,da219695-38d3-45cc-8c74-5f654ae6d46a
+dd928eb8-0ebc-4947-8153-db6ecd528fb7,"Webster, Bennett and Cooper",HEALTHCARE,US,REG-361825,Dawnbury,True,dd928eb8-0ebc-4947-8153-db6ecd528fb7
+5243e6cc-4a2a-4705-8029-5adbbffa68fc,West-Robinson,ENERGY,AR,REG-330368,South Albertborough,True,5243e6cc-4a2a-4705-8029-5adbbffa68fc
+d46961e0-858d-47a9-8b33-6dc0e19ee3de,Davey-Kelly,MANUFACTURING,BR,REG-248146,North Maureen,True,d46961e0-858d-47a9-8b33-6dc0e19ee3de
+07731028-d0ca-46af-aeb5-9d55b85f2334,Ellis-Roberts,LOGISTICS,AR,REG-491586,Denisburgh,True,07731028-d0ca-46af-aeb5-9d55b85f2334
+9c1e5664-d8ce-4e31-b684-32ac2a77331e,Murray-Burgess,MANUFACTURING,GB,REG-902508,Dickinsonland,True,9c1e5664-d8ce-4e31-b684-32ac2a77331e
+217da72f-3135-48b0-bfa6-8e23a6c3ca6d,Hart LLC,AGRICULTURE,DE,REG-901712,Sianbury,True,217da72f-3135-48b0-bfa6-8e23a6c3ca6d
+5ea627c6-d7ec-4c68-ab8c-1069ef48f1c3,Parkinson LLC,MANUFACTURING,BR,REG-566972,Jenkinsmouth,True,5ea627c6-d7ec-4c68-ab8c-1069ef48f1c3
+645f3318-44c1-4229-a5fa-1b6bdbab4bbb,"Duncan, Edwards and Hale",RETAIL,US,REG-794810,Ritaview,True,645f3318-44c1-4229-a5fa-1b6bdbab4bbb
+0b34b854-b00a-4cd5-a6b7-6b1e0dce1a3c,Ali-Johnson,CONSTRUCTION,BR,REG-436291,East Ryan,True,0b34b854-b00a-4cd5-a6b7-6b1e0dce1a3c
+139d6221-bfaa-4458-a96f-448ccf07d91f,Taylor and Sons,FINANCE,BR,REG-772109,Lake Marilyn,True,139d6221-bfaa-4458-a96f-448ccf07d91f
+30e124bd-4923-4614-a3e9-cd1c6b839917,Fleming-Howard,RETAIL,BR,REG-943130,Lake Louis,True,30e124bd-4923-4614-a3e9-cd1c6b839917
+91eec4cd-3667-486d-828d-f0236d9dd55a,"Rowley, Butler and Foster",RETAIL,DE,REG-210482,Parkerborough,True,91eec4cd-3667-486d-828d-f0236d9dd55a
+d18e9bc5-593a-46c3-9680-b5e0b8ada0ac,"Lewis, Grant and Macdonald",AGRICULTURE,BR,REG-237955,North Graham,True,d18e9bc5-593a-46c3-9680-b5e0b8ada0ac
+23b701d4-05d0-4329-9492-7c35135a12f8,Webb Group,TECHNOLOGY,DE,REG-639443,Hunterchester,True,23b701d4-05d0-4329-9492-7c35135a12f8
+522ba968-46a7-4998-99c6-659fa4dd48f8,"Harrison, Banks and Ali",RETAIL,BR,REG-276791,Crossborough,True,522ba968-46a7-4998-99c6-659fa4dd48f8
+94527f32-5f11-460d-9ba9-694b8d7a3470,Wright-Simpson,ENERGY,AR,REG-799663,Mariaborough,True,94527f32-5f11-460d-9ba9-694b8d7a3470
+00fdd92e-8ce3-4151-b0b7-bb29585f193f,Taylor-Little,CONSTRUCTION,BR,REG-550666,Webbmouth,True,00fdd92e-8ce3-4151-b0b7-bb29585f193f
+eee389da-b1c4-4554-b2f9-d5f7a949e724,"Warren, Thompson and Lyons",ENERGY,BR,REG-112542,Smithview,True,eee389da-b1c4-4554-b2f9-d5f7a949e724
+4a65a4e7-df36-4b7e-8aba-5fd33bd83f7c,Sharp-Gallagher,LOGISTICS,US,REG-218639,Brianland,True,4a65a4e7-df36-4b7e-8aba-5fd33bd83f7c
+542f1a9f-1d59-47cf-8e8c-ef28c62ece3a,"Khan, Green and Law",ENERGY,US,REG-209649,East Natashaberg,True,542f1a9f-1d59-47cf-8e8c-ef28c62ece3a
+5044e40a-f15c-4df2-afc9-d95ff886076f,Davidson Group,ENERGY,US,REG-724835,Port Paulbury,True,5044e40a-f15c-4df2-afc9-d95ff886076f
+e49c29e9-32bc-4fab-8c39-050316047dfb,Carter LLC,CONSTRUCTION,DE,REG-279797,Port Lewis,True,e49c29e9-32bc-4fab-8c39-050316047dfb
+d7826bd2-f226-4e72-a467-e4fb797da02c,Wells Ltd,RETAIL,GB,REG-743865,Clarkeland,True,d7826bd2-f226-4e72-a467-e4fb797da02c
+76867ff9-8863-4a7e-965b-5ca7c9f3f677,Knight Group,AGRICULTURE,BR,REG-217951,Duncanfort,True,76867ff9-8863-4a7e-965b-5ca7c9f3f677
+92f68d71-ec88-4e2f-add4-aed8cddc61a2,Porter PLC,HOSPITALITY,BR,REG-934805,New Frederick,True,92f68d71-ec88-4e2f-add4-aed8cddc61a2
+0160de3c-2836-42aa-954c-4ff991e00b93,Hall-Read,ENERGY,BR,REG-370853,South Allan,True,0160de3c-2836-42aa-954c-4ff991e00b93
+45185364-6d9e-49ac-9f82-3d5b70288e58,Richards Group,HOSPITALITY,AR,REG-696577,Port Jeanshire,True,45185364-6d9e-49ac-9f82-3d5b70288e58
+db5692c4-4d50-4619-80d8-9dc645e5a13f,"Morton, Smith and Robinson",HOSPITALITY,AR,REG-357801,Hawkinsside,True,db5692c4-4d50-4619-80d8-9dc645e5a13f
+81f1dbdc-5ea1-4776-96f3-be43ef1ea9d1,"Marsden, Green and Cox",CONSTRUCTION,US,REG-122373,Port Wendymouth,True,81f1dbdc-5ea1-4776-96f3-be43ef1ea9d1
+36186447-0b7d-4566-98eb-4a1800b0c130,Smith Group,MANUFACTURING,BR,REG-670576,Sinclairfort,True,36186447-0b7d-4566-98eb-4a1800b0c130
+ace4453a-e56b-4dbd-a16d-2010b64c529f,James Inc,FINANCE,BR,REG-226305,Christopherbury,True,ace4453a-e56b-4dbd-a16d-2010b64c529f
+c4084fd1-bb61-4128-a58e-3af4aa66bc41,Hall Ltd,RETAIL,US,REG-969607,Raymondstad,True,c4084fd1-bb61-4128-a58e-3af4aa66bc41
+9390181f-f215-4783-9661-c654ddb4ff6d,Walker Group,MANUFACTURING,DE,REG-939719,Jillmouth,True,9390181f-f215-4783-9661-c654ddb4ff6d
+e56f3947-62a4-4296-8e35-fcca80f74aab,Green PLC,CONSTRUCTION,GB,REG-520642,Kevinland,True,e56f3947-62a4-4296-8e35-fcca80f74aab
+60264361-3c6a-4ae4-b9bf-8343e29112e3,"Lloyd, Johnson and Bull",AGRICULTURE,BR,REG-116053,North Gary,True,60264361-3c6a-4ae4-b9bf-8343e29112e3
+0313a485-b33d-477e-990a-8459818251ea,Rahman-Williams,LOGISTICS,GB,REG-846484,Port Lee,True,0313a485-b33d-477e-990a-8459818251ea
+0dd3a2c1-4a7a-478d-a499-027b5d144fe3,Cooper PLC,CONSTRUCTION,US,REG-309376,New Roy,True,0dd3a2c1-4a7a-478d-a499-027b5d144fe3
+0f28bc90-9970-4fb1-981f-48437101907b,Barnes-Allen,FINANCE,DE,REG-645413,South Dennismouth,True,0f28bc90-9970-4fb1-981f-48437101907b
+8b8ed069-875d-4830-a833-dc0550b42b89,Booth Ltd,FINANCE,BR,REG-642795,Bakerland,True,8b8ed069-875d-4830-a833-dc0550b42b89
+171b95fa-2328-4a5d-916e-7e27912163b0,"Thomson, Wilson and Palmer",MANUFACTURING,BR,REG-436765,Murrayberg,True,171b95fa-2328-4a5d-916e-7e27912163b0
+3ab5fa0d-6e37-4830-8507-8341d410d932,"Green, Ross and Lawrence",MANUFACTURING,DE,REG-686737,Naomiland,True,3ab5fa0d-6e37-4830-8507-8341d410d932
+beea78a5-d376-4d37-bef8-079f30f63056,Pickering-Stokes,LOGISTICS,BR,REG-508506,Garrybury,True,beea78a5-d376-4d37-bef8-079f30f63056
+a0f38185-9c53-40a1-b4c3-02a896489527,Jordan-Bradley,LOGISTICS,GB,REG-312995,East Carolyntown,True,a0f38185-9c53-40a1-b4c3-02a896489527
+f9aaff7b-345e-4a89-b0a4-d447c7915cc5,"Sanderson, Harrison and Baker",AGRICULTURE,BR,REG-834911,North Carolyn,True,f9aaff7b-345e-4a89-b0a4-d447c7915cc5
+6b14eb22-a716-465f-944b-952f29f293cb,Cooper-Baker,AGRICULTURE,US,REG-159902,Lake Robertshire,True,6b14eb22-a716-465f-944b-952f29f293cb
+e68729d9-b8c5-4af0-84d3-c141b077bf93,Coates LLC,TECHNOLOGY,DE,REG-231555,Smithmouth,True,e68729d9-b8c5-4af0-84d3-c141b077bf93
+61bde1b1-702d-4921-9d49-9a392ed6a61d,Matthews PLC,TECHNOLOGY,BR,REG-379300,West Michael,True,61bde1b1-702d-4921-9d49-9a392ed6a61d
+f99c0869-4fb5-49e6-b862-75f7305a5255,Pope and Sons,ENERGY,BR,REG-928872,Lake Deborahshire,True,f99c0869-4fb5-49e6-b862-75f7305a5255
+04218613-6646-4054-98c9-73e9273f88cf,"Williams, Spencer and Smart",MANUFACTURING,BR,REG-356247,West Oliver,True,04218613-6646-4054-98c9-73e9273f88cf
+6b23a95a-9fc3-4cf1-be8f-4fbc7be78c2d,Kelly-Richards,CONSTRUCTION,BR,REG-203940,Bennettmouth,True,6b23a95a-9fc3-4cf1-be8f-4fbc7be78c2d
+30def173-9501-4de6-9896-8a19c2a00daa,"Murray, O'Neill and Douglas",FINANCE,BR,REG-149855,North Fionachester,True,30def173-9501-4de6-9896-8a19c2a00daa
+6f50c641-a28b-4a3f-b707-2cef1e988285,Jackson Group,AGRICULTURE,US,REG-148043,Ericmouth,True,6f50c641-a28b-4a3f-b707-2cef1e988285
+f108b053-caf1-44b4-b308-b7b19bf45fad,Pratt Ltd,HOSPITALITY,BR,REG-712642,Pollardshire,True,f108b053-caf1-44b4-b308-b7b19bf45fad
+9b8171b3-d47e-4a97-9b17-31013712228f,Collins PLC,AGRICULTURE,US,REG-386191,Lake Ben,True,9b8171b3-d47e-4a97-9b17-31013712228f
+8a4353eb-a17d-406e-a452-491742359097,"Harvey, Butler and Gardiner",FINANCE,DE,REG-887503,East Leighberg,True,8a4353eb-a17d-406e-a452-491742359097
+0b5878f0-f532-4d5a-bb34-8ef3991947d7,"Baxter, Smith and Allan",HOSPITALITY,BR,REG-139127,Matthewsview,True,0b5878f0-f532-4d5a-bb34-8ef3991947d7
+4f000df6-1d52-4819-814f-11b04ede1484,Tomlinson and Sons,AGRICULTURE,BR,REG-313070,Lesleyfort,True,4f000df6-1d52-4819-814f-11b04ede1484
+a675663e-1d54-49f3-a71e-6e890b99206f,Cox Group,HEALTHCARE,BR,REG-614108,Littlebury,True,a675663e-1d54-49f3-a71e-6e890b99206f
+38e5c3a5-4636-4ab1-8b2a-01228440eb52,Chambers PLC,LOGISTICS,BR,REG-144328,South Lynnmouth,True,38e5c3a5-4636-4ab1-8b2a-01228440eb52
+1df627ee-b2f9-4a68-b2ea-55c75ebbc25d,"Cook, Edwards and Wilson",ENERGY,BR,REG-571377,West Henrychester,True,1df627ee-b2f9-4a68-b2ea-55c75ebbc25d
+28a69567-6d38-4b20-be9a-79865c6d5240,Simpson Group,RETAIL,BR,REG-850111,New Jacqueline,True,28a69567-6d38-4b20-be9a-79865c6d5240
+e0a4f520-d056-4fc7-a5d3-370f6799598f,"Rowley, Harris and Simpson",CONSTRUCTION,BR,REG-932356,Alexandrashire,True,e0a4f520-d056-4fc7-a5d3-370f6799598f
+5119f7c5-0d22-43f7-a598-7ad39347b66f,Rice Group,AGRICULTURE,AR,REG-859216,Lake Vincent,True,5119f7c5-0d22-43f7-a598-7ad39347b66f
+b83545ab-67a7-4c1d-847a-132954145ba9,Barnett-Mitchell,LOGISTICS,DE,REG-981612,Jamesside,True,b83545ab-67a7-4c1d-847a-132954145ba9
+551f6f14-8daa-4410-bdd2-32aa88b47597,"Wilson, Marsh and James",HOSPITALITY,US,REG-801529,North Jeremy,True,551f6f14-8daa-4410-bdd2-32aa88b47597
+cb41e3e5-bdc4-4046-a13a-9ff1913540f0,Miah Group,HEALTHCARE,BR,REG-801095,South Kenneth,True,cb41e3e5-bdc4-4046-a13a-9ff1913540f0
+bf5bd1f5-1835-4ff1-95a6-9d66a527d4b9,Taylor Inc,AGRICULTURE,US,REG-582460,East Joyce,True,bf5bd1f5-1835-4ff1-95a6-9d66a527d4b9
+025abde5-e7e3-498d-aa51-4c902640ff7c,Hicks-Murphy,ENERGY,BR,REG-871814,Port Lesleyfurt,True,025abde5-e7e3-498d-aa51-4c902640ff7c
+53cf5c63-865a-40ab-93b9-fff05adeb836,Brown and Sons,FINANCE,US,REG-446580,Port Dianatown,True,53cf5c63-865a-40ab-93b9-fff05adeb836
+26ef68f2-2497-4c06-87b3-be596edee870,Walker-Martin,LOGISTICS,BR,REG-339816,Martynport,True,26ef68f2-2497-4c06-87b3-be596edee870
+59cd96a8-5f84-4017-911d-958f406e7ec6,"Bevan, Bray and White",CONSTRUCTION,BR,REG-530089,South Joannafurt,True,59cd96a8-5f84-4017-911d-958f406e7ec6
+4214e7f4-993e-42da-b2ee-8067ac2ea440,"Day, Green and Kent",HEALTHCARE,BR,REG-309312,Lake Stewart,True,4214e7f4-993e-42da-b2ee-8067ac2ea440
+3a34f2a1-14dd-477c-aeed-3a3023ab1b9f,Reynolds-Jordan,HOSPITALITY,BR,REG-429752,Crosston,True,3a34f2a1-14dd-477c-aeed-3a3023ab1b9f
+8bf4de21-ff3f-48cc-9632-7b604130bdd8,Dawson-Collins,CONSTRUCTION,US,REG-441517,Port Abigailfurt,True,8bf4de21-ff3f-48cc-9632-7b604130bdd8
+9c9809a8-5683-48bd-b58f-195344a54eed,Andrews-Ward,LOGISTICS,AR,REG-367188,South Cameron,True,9c9809a8-5683-48bd-b58f-195344a54eed
+29366f42-4378-44ec-b2e6-e47f9048ffd6,Smith and Sons,HEALTHCARE,BR,REG-924712,Port Arthurside,True,29366f42-4378-44ec-b2e6-e47f9048ffd6
+2b0b3c77-f6ca-4e97-bda2-ffded169c51b,"Green, Stokes and Pearson",FINANCE,US,REG-395524,Lindseyport,True,2b0b3c77-f6ca-4e97-bda2-ffded169c51b
+b7f47c90-a8f6-45cf-aacc-d74a89cbe319,Jones Ltd,ENERGY,US,REG-863703,Port Marchaven,True,b7f47c90-a8f6-45cf-aacc-d74a89cbe319
+d502d276-1d1f-453d-a310-858200240d46,"Gibson, Stanley and Barnes",LOGISTICS,US,REG-823951,East Keith,True,d502d276-1d1f-453d-a310-858200240d46
+220a5703-f33b-48ee-8223-404d5ee2a2e8,Holmes Inc,FINANCE,BR,REG-669625,Lake Robert,True,220a5703-f33b-48ee-8223-404d5ee2a2e8
+7748bea9-e428-4d00-9194-c9871f6ef123,Edwards PLC,MANUFACTURING,BR,REG-761403,Morrischester,True,7748bea9-e428-4d00-9194-c9871f6ef123
+dc81046c-1b20-44b6-8a7f-0f9f179c497c,Lee-Brown,HOSPITALITY,DE,REG-725317,Williston,True,dc81046c-1b20-44b6-8a7f-0f9f179c497c
+9fa09934-6be8-40a7-a8b3-a2061b75aa6c,"Cook, Russell and Wilson",ENERGY,US,REG-218892,Lesliechester,True,9fa09934-6be8-40a7-a8b3-a2061b75aa6c
+3c5dd05b-d0d7-4670-b5da-96b8ccd00edd,"Barrett, Gray and Duncan",HEALTHCARE,GB,REG-185586,Quinnstad,True,3c5dd05b-d0d7-4670-b5da-96b8ccd00edd
+9361fcd9-b42f-42bc-8923-2e27ddfc41be,Barber-Evans,HOSPITALITY,AR,REG-176043,North Rosemary,True,9361fcd9-b42f-42bc-8923-2e27ddfc41be
+a8cf9471-afdd-4b3c-98ee-25665d7d88a8,Smith Group,FINANCE,AR,REG-223666,Owenland,True,a8cf9471-afdd-4b3c-98ee-25665d7d88a8
+7e9f8e07-418c-4ec9-b366-42263ece3810,Smith Group,MANUFACTURING,US,REG-820794,Parkertown,True,7e9f8e07-418c-4ec9-b366-42263ece3810
+bfb907bb-d2ea-490b-94a9-7c0f02446469,"Harper, Marsh and Saunders",CONSTRUCTION,GB,REG-804360,Powellland,True,bfb907bb-d2ea-490b-94a9-7c0f02446469
+54995f77-12d6-4c2f-b2f0-a553a35747a3,Allan Group,ENERGY,BR,REG-951423,Port Ryanmouth,True,54995f77-12d6-4c2f-b2f0-a553a35747a3
+422855d7-5e7c-42e6-a38f-11bd04daf6d4,Willis-Patel,FINANCE,BR,REG-631067,Port Maureen,True,422855d7-5e7c-42e6-a38f-11bd04daf6d4
+f5afdfcc-c301-4267-8abc-cab9e8d94f4f,Bruce Inc,HOSPITALITY,BR,REG-654548,South Rachaelburgh,True,f5afdfcc-c301-4267-8abc-cab9e8d94f4f
+171899fb-c505-4107-a678-656921757588,Patel and Sons,MANUFACTURING,US,REG-608454,New Ronaldside,True,171899fb-c505-4107-a678-656921757588
+46490b0c-2f6f-47e6-aff4-0c60961521e3,Hayward LLC,CONSTRUCTION,US,REG-519386,Bethanyland,True,46490b0c-2f6f-47e6-aff4-0c60961521e3
+2e3a9362-f258-4722-ae34-658a81dc013e,Mills and Sons,FINANCE,GB,REG-787530,New Jeffrey,True,2e3a9362-f258-4722-ae34-658a81dc013e
+5c85f4c3-fd49-468b-ae2f-58a8b4f73b65,Parkin Ltd,HOSPITALITY,US,REG-542937,Port Brian,True,5c85f4c3-fd49-468b-ae2f-58a8b4f73b65
+768bd347-7e94-4751-835f-430a2b68ad58,Walker-Patel,MANUFACTURING,BR,REG-938111,McKenzietown,True,768bd347-7e94-4751-835f-430a2b68ad58
+59a38202-1b5c-45d1-9914-611c9c0250ea,Anderson-Gill,FINANCE,BR,REG-205393,Port Shirleyton,True,59a38202-1b5c-45d1-9914-611c9c0250ea
+5986bf68-4764-4a97-be3e-65bd9061046a,"Swift, Wright and Davies",CONSTRUCTION,BR,REG-692076,Elliotthaven,True,5986bf68-4764-4a97-be3e-65bd9061046a
+f5cce830-c2c1-4a4b-982a-306b483d3d34,Harris and Sons,ENERGY,US,REG-796888,South Barry,True,f5cce830-c2c1-4a4b-982a-306b483d3d34
+e42e61d1-1e8c-4d9e-b0c2-534d2e6b5338,"Thompson, Ward and Jones",FINANCE,DE,REG-400273,South Lydiaburgh,True,e42e61d1-1e8c-4d9e-b0c2-534d2e6b5338
+fe1014c9-ca8a-4e6a-ae36-d13310e96019,Barnes and Sons,AGRICULTURE,BR,REG-786278,Royhaven,True,fe1014c9-ca8a-4e6a-ae36-d13310e96019
+b90e7d02-f7ac-4a1e-a98c-97249074ae1c,Clarke-Woods,FINANCE,BR,REG-427772,South Chelseaton,True,b90e7d02-f7ac-4a1e-a98c-97249074ae1c
+41300f06-cb5d-48a8-9d15-d39404729d48,Parsons PLC,TECHNOLOGY,BR,REG-241850,Kyleville,True,41300f06-cb5d-48a8-9d15-d39404729d48
+8b2c72b2-c4b6-468b-b8d8-e6a9a60fef1d,Lewis-Smith,RETAIL,BR,REG-942513,Bradleystad,True,8b2c72b2-c4b6-468b-b8d8-e6a9a60fef1d
+0ed7238d-dfde-4f2c-a1bf-91bec4551751,Rhodes and Sons,FINANCE,GB,REG-444987,North Paulaland,True,0ed7238d-dfde-4f2c-a1bf-91bec4551751
+6c7ceb32-78de-4e15-82b3-e24d405cfb96,"Marsden, Davies and Fowler",MANUFACTURING,AR,REG-597693,South Clivehaven,True,6c7ceb32-78de-4e15-82b3-e24d405cfb96
+8b6a80d2-b4eb-4d83-99ca-53dd03434d5b,Lewis and Sons,TECHNOLOGY,BR,REG-802270,North Katieside,True,8b6a80d2-b4eb-4d83-99ca-53dd03434d5b
+d1139cb3-85bc-4346-84fa-c41355a63e72,"Mason, Watson and Lynch",MANUFACTURING,AR,REG-438723,Ashleymouth,True,d1139cb3-85bc-4346-84fa-c41355a63e72
+69e70861-73f8-47c6-a403-e264bc906a8d,"Allen, Hope and Tomlinson",RETAIL,AR,REG-745983,West Toby,True,69e70861-73f8-47c6-a403-e264bc906a8d
+d825fa6c-0866-4686-8fec-0f30209009bd,"Green, Cunningham and Weston",CONSTRUCTION,DE,REG-206630,New Jacquelineborough,True,d825fa6c-0866-4686-8fec-0f30209009bd
+e57b5268-5fcd-42bd-a0fe-7e4c62f759a1,Miles PLC,AGRICULTURE,BR,REG-673365,Barbarafurt,True,e57b5268-5fcd-42bd-a0fe-7e4c62f759a1
+9ddfbb0f-d662-4015-a1ec-5db94be10551,"Pugh, Ferguson and Page",CONSTRUCTION,US,REG-629431,New Victoriaberg,True,9ddfbb0f-d662-4015-a1ec-5db94be10551
+c6ed9747-593b-4224-b0d9-26d67f4ab2dc,"Evans, Nicholson and Dodd",HOSPITALITY,BR,REG-111072,New Darren,True,c6ed9747-593b-4224-b0d9-26d67f4ab2dc
+997d206e-dfdb-4325-9167-3a16869c8b40,Matthews-Chapman,FINANCE,BR,REG-842858,Colemanborough,True,997d206e-dfdb-4325-9167-3a16869c8b40
+8c9143fd-4524-4fe6-8ce0-d2989e36cc7b,"Martin, Field and Hayes",ENERGY,BR,REG-512692,Port Billyview,True,8c9143fd-4524-4fe6-8ce0-d2989e36cc7b
+30e124bd-4923-4614-a3e9-cd1c6b839917,Fleming-Howard,RETAIL,BR,REG-943130,Lake Louis,False,a96baab1-2fec-4058-bf5b-6673078e75f4
+1ac0a06d-1522-4dd3-90ed-677cc60383ac,pritchard llc - HQ,ENERGY,AR,REG-770285,Tomview,False,de48ffda-1b09-4263-a7b6-f005cb377372
+ba23143c-258b-41a7-b43b-11aa9754f58d,Williams-Long - HQ,CONSTRUCTION,BR,REG-701561,Port Guyberg,False,3ce18e91-fb3d-4394-bbc5-79023baa6983
+8bf4de21-ff3f-48cc-9632-7b604130bdd8,Dawson-Collins,CONSTRUCTION,US,REG-441517,Port Abigailfurt,False,ea322122-18cf-47d2-8e75-b002f1ae78c0
+f9aaff7b-345e-4a89-b0a4-d447c7915cc5,"Sanderson, Harriso nand Baker",AGRICULTURE,BR,REG-834911,North Carolyn,False,eb445a52-e39a-4760-aab0-629bed4f6985
+ace4453a-e56b-4dbd-a16d-2010b64c529f,jame sinc,FINANCE,BR,REG-226305,Christopherbury,False,ea6b361c-caaf-475d-b616-604cbc196659
+21b16cf4-b83c-4040-9dfc-4929b0daa92a,Barker-Lane,CONSTRUCTION,BR,REG-804460,Martinfort,False,98f861f3-045b-4661-b462-97db955c5135
+a8cf9471-afdd-4b3c-98ee-25665d7d88a8,Smtih Group MAIN,FINANCE,AR,REG-223666,Owenland,False,72172d06-76cc-4b0c-af22-7f35839797ea
+422855d7-5e7c-42e6-a38f-11bd04daf6d4,Willis-Patel - Hq,FINANCE,BR,REG-631067,Port Maureen,False,83f4f59b-b077-4a0e-bde6-3321e0660b55
+32ae4817-993e-4961-8965-162b6b1ec8eb,Robinson-Warner,ENERGY,US,REG-237080,East Eileen,False,457b2327-d931-40f7-8545-16b16394ae0a
+b5993f4e-58f9-4431-8291-ecbf30f2d3db,Graner-Smith,ENERGY,BR,REG-622954,Kellyborough,False,4fc87cce-1af7-4afb-bac4-1c708944e06e
+5986bf68-4764-4a97-be3e-65bd9061046a,"Swift, Wright and aDvies",CONSTRUCTION,BR,REG-692076,Elliotthaven,False,bcfccc43-9aae-48a4-a658-d49990189d72
+7748bea9-e428-4d00-9194-c9871f6ef123,EDWARDS PLC BRANCH,MANUFACTURING,BR,REG-761403,Morrischester,False,6d95ff46-59ec-4fdb-a458-0069e8fc6717
+a67d07fd-7044-42c5-9ba7-47fac235e2b2,"Robinson, West an dEvans A/C",MANUFACTURING,US,REG-353110,New Jenniferville,False,14fe6213-f315-434e-8e33-988d15b2509e
+b90e7d02-f7ac-4a1e-a98c-97249074ae1c,Clarke-oWods A/C,FINANCE,BR,REG-427772,South Chelseaton,False,d8fe79ed-081a-425d-98ef-2bc8b76492f6
+46490b0c-2f6f-47e6-aff4-0c60961521e3,Hawyard LLC,CONSTRUCTION,US,REG-519386,Bethanyland,False,d41e58c5-650d-4533-b1df-ff96a1e4d988
+d452507f-96a9-480e-8286-0257829d0319,Jennings-iGbson,FINANCE,US,REG-375360,South Mary,False,4b6c567f-aa19-482c-a08e-f3b17227d9f0
+025abde5-e7e3-498d-aa51-4c902640ff7c,hicks-murphy,ENERGY,BR,REG-871814,Port Lesleyfurt,False,4193e5f4-d6b4-4563-9fdf-afe8b097152c
+418d471d-ed7b-4924-9c10-672ba12ce4a6,Riley Ltd MAIN,MANUFACTURING,BR,REG-599366,West Dennis,False,21e09eb2-bc8a-431b-8784-7a5a98db3e06
+5b545606-cab7-4646-a548-405993ccab90,"Long, Long and Lyons (TRADING)",MANUFACTURING,BR,REG-962702,Gillianburgh,False,81d4aa20-43ae-43fe-8767-94fe404bf959
+171b95fa-2328-4a5d-916e-7e27912163b0,"Tohmson, Wilson and Palmer",MANUFACTURING,BR,REG-436765,Murrayberg,False,e4dc55a6-6207-4e80-b98d-1101f58bc707
+b7d522c1-60d9-46af-a2b2-57c4b35888d6,Williams adn Sons,CONSTRUCTION,BR,REG-393242,New Brucehaven,False,238f96b3-517f-4601-9a14-8cf557b2dd34
+b83545ab-67a7-4c1d-847a-132954145ba9,barnett-mitchell - HQ,LOGISTICS,DE,REG-981612,Jamesside,False,ea71b396-7c86-4e85-9890-5bf002bc237f
+0b34b854-b00a-4cd5-a6b7-6b1e0dce1a3c,ALI-JOHNSON,CONSTRUCTION,BR,REG-436291,East Ryan,False,dba3c463-9b0d-49ac-8224-0e050effb9a9
+86911e62-4cfd-4113-8725-9798398c3b93,Norman nIc,FINANCE,AR,REG-253533,South Robert,False,1b401069-d78d-4c63-beb1-44af64b76056
+8924dc0c-e217-431f-9f5f-6fd819419003,"cox, rowley and harvey",MANUFACTURING,US,REG-625687,Marshallchester,False,680212cd-1377-4777-bfac-898b21936c3e
+da219695-38d3-45cc-8c74-5f654ae6d46a,"Roberts, Smith and Barton",ENERGY,AR,REG-385424,West Hughtown,False,98172826-2412-4d64-a66e-43dec5aacd12
+ecb9112c-b32c-4852-b58d-e829f9c3593a,"Oliver, Hart and Clark - HQ",HEALTHCARE,BR,REG-631823,Geraldinehaven,False,8cf09983-a603-48f9-ad91-6c1fdede9fdb
+3ab5fa0d-6e37-4830-8507-8341d410d932,"Green, Ross and Lawrence MAIN",MANUFACTURING,DE,REG-686737,Naomiland,False,21bd1b92-286d-44c9-aa2b-06fd0ae5974c
+f99c0869-4fb5-49e6-b862-75f7305a5255,Pope And Sons,ENERGY,BR,REG-928872,Lake Deborahshire,False,27e04c71-1345-4598-8789-f53cbeb9eeec
+da060984-1f1c-49ed-ba9f-df37fb243431,"Roberts, Brown And Evans",AGRICULTURE,US,REG-844867,West Scott,False,330b19de-873b-481c-8d2b-22356efb6c9f
+d0c51f18-e9f7-40f6-8b13-2ac2c9969272,Walker nIc,CONSTRUCTION,BR,REG-216929,Port Kevin,False,e17d7bc6-de1a-4219-8a0b-db4080a70b40
+fda8a4c0-38e3-4891-a72f-b0710bba6751,Robinosn Inc,MANUFACTURING,BR,REG-510198,Blakeport,False,53753003-b2e5-4c49-a773-574dfd5ec4ad
+a40d955d-f70e-45a8-a6ea-4272bfbacd97,Le-eHarris,TECHNOLOGY,DE,REG-843661,Gilberttown,False,f60db633-b1ed-48f2-9497-3e0148432e81
+cb41e3e5-bdc4-4046-a13a-9ff1913540f0,Miah Grp,HEALTHCARE,BR,REG-801095,South Kenneth,False,79350a41-68e1-40e8-a9ba-01204a99cd25
+542f1a9f-1d59-47cf-8e8c-ef28c62ece3a,"khan, green and law",ENERGY,US,REG-209649,East Natashaberg,False,2cedf24f-b383-4813-a80c-5c7161f13871
+30def173-9501-4de6-9896-8a19c2a00daa,"Murray, O'Neill and Dougals",FINANCE,BR,REG-149855,North Fionachester,False,75c1cb51-e387-4e8c-a4a2-1269e6c94fa9
+f108b053-caf1-44b4-b308-b7b19bf45fad,Pratt Ltd BRANCH,HOSPITALITY,BR,REG-712642,Pollardshire,False,5f642bf7-31b8-4dcc-90c0-e6ff5ee12308
+220a5703-f33b-48ee-8223-404d5ee2a2e8,Holmes Inc,FINANCE,BR,REG-669625,Lake Robert,False,e06d6030-5aeb-499b-8138-7abe766bdc81
+0c35f160-9e28-45c9-b741-34655793e983,Ellis Grp MAIN,HOSPITALITY,US,REG-226224,New Chloe,False,a6220a59-ff17-404a-8bfa-ab72659f9d7b
+de213c99-7b92-4803-8fdd-b8c7e4f7ccb9,smith plc,FINANCE,GB,REG-754294,Lake Billy,False,2d063ae5-d030-4a53-a72b-6b4360c7960d
+c6ed9747-593b-4224-b0d9-26d67f4ab2dc,"Evans, Nicholsno and Dodd BRANCH",HOSPITALITY,BR,REG-111072,New Darren,False,babc665f-6539-4f62-b164-2754b48b68fb
+5c5557b2-e18a-4e0d-a4ba-0e1197315c58,Marshlal Ltd,ENERGY,US,REG-364234,North Alisontown,False,2df8f5a3-deb7-48c2-8bd8-8f391602979d
+2db49143-851d-4fe1-86a3-10cb6dc83057,"Clark ,Cooper and Hill",LOGISTICS,BR,REG-714245,Stephenside,False,46a388b5-2f85-4d06-a829-47f5e0622372
+0f28bc90-9970-4fb1-981f-48437101907b,barnes-allen,FINANCE,DE,REG-645413,South Dennismouth,False,593b776f-e99c-44c1-9252-d5f4f681af78
+e57b5268-5fcd-42bd-a0fe-7e4c62f759a1,miles plc,AGRICULTURE,BR,REG-673365,Barbarafurt,False,985c3175-bd2b-46d3-b4ef-73a264e596a7
+03c0a1c3-9df2-4a1d-b9df-f199933384c3,MAHMOOD-PARSONS,RETAIL,BR,REG-225817,Bartontown,False,71dbb77c-e397-496d-a488-029501768db8
+243201d9-9825-4ac3-af9a-9d942651dbba,barnes-whitehouse,TECHNOLOGY,US,REG-304218,Lake Ronaldmouth,False,f8821f23-abbf-4073-96e8-ed13f2623990
+38e5c3a5-4636-4ab1-8b2a-01228440eb52,Chambers Plc,LOGISTICS,BR,REG-144328,South Lynnmouth,False,cf158ca5-7dd4-4da4-b9e4-bd9d763684ce
+5243e6cc-4a2a-4705-8029-5adbbffa68fc,West-Robinson - HQ,ENERGY,AR,REG-330368,South Albertborough,False,5baa6771-1750-46f9-9590-23e7f4fd2cf3
+36186447-0b7d-4566-98eb-4a1800b0c130,smith group BRANCH,MANUFACTURING,BR,REG-670576,Sinclairfort,False,45431a80-bac7-4f45-9f75-8d985b375941
+54995f77-12d6-4c2f-b2f0-a553a35747a3,Allan Gorup,ENERGY,BR,REG-951423,Port Ryanmouth,False,a15af124-c51f-446f-81f2-5ed55a3838bf
+e11ad460-ef12-4f38-b348-15a8fd08ce15,"Lawrence, Doherty and Harding",HOSPITALITY,AR,REG-433717,Cameronstad,False,3f6c53da-a80f-4c63-be71-b908ddb89f1b
+beea78a5-d376-4d37-bef8-079f30f63056,Pcikering-Stokes,LOGISTICS,BR,REG-508506,Garrybury,False,50f017d5-aae8-4720-a6c4-9f7dfd83b4bf
+9390181f-f215-4783-9661-c654ddb4ff6d,Walker Group A/C,MANUFACTURING,DE,REG-939719,Jillmouth,False,6b5e5e44-ae10-451f-ba82-c3d2eda9d897
+571f9e7e-68c1-4f53-b814-814d98367972,Gran tPLC MAIN,ENERGY,US,REG-398411,East Shaun,False,93e4eae9-d0db-4c84-b666-be6b04e02823
+0b5878f0-f532-4d5a-bb34-8ef3991947d7,"Baxter, Smith adn Allan",HOSPITALITY,BR,REG-139127,Matthewsview,False,7b9d157d-5353-490c-8f05-a2a1f185655f
+23b701d4-05d0-4329-9492-7c35135a12f8,Webb Gorup,TECHNOLOGY,DE,REG-639443,Hunterchester,False,a2449ca4-df6d-4cbc-b9f5-5e93b620f766
+bfb907bb-d2ea-490b-94a9-7c0f02446469,"Harper, Marsh andS aunders",CONSTRUCTION,GB,REG-804360,Powellland,False,5c992c0e-d3e0-47f6-bf5d-fb6ceab5b8fd
+91eec4cd-3667-486d-828d-f0236d9dd55a,"Rowley, Butler and Foster - HQ",RETAIL,DE,REG-210482,Parkerborough,False,ed3da0e3-3504-4543-aaca-7bd04ad9e85f
